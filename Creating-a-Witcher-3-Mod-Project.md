@@ -2,7 +2,7 @@
 
 
 ***
-### [Previous: Getting Started](https://github.com/Traderain/Wolven-kit/wiki/Getting-Started) --- [Next: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)
+### [Previous: Getting Started](https://github.com/Traderain/Wolven-kit/wiki/Getting-Started) --- [Next: Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
 ***
 
 After the paths have been correctly specified, you are greeted with the Welcome Form. 
