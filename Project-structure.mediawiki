@@ -2,12 +2,18 @@
 files
 ├───Mod
 │     ├───Bundle //Pack and metadata.
+│     ├───CollisionCache //Cooked and cached
 │     ├───TextureCache //Cooked and cached
 │     ├───SoundCache //Cached
 │     └───scripts //Copied
-└───DLC
-      ├───Bundle //Pack and metadata.
-      ├───TextureCache //Cooked and cached
-      ├───SoundCache //Cached
-      └───scripts //Copied
+├───DLC
+|     ├───Bundle //Pack and metadata.
+│     ├───CollisionCache //Cooked and cached
+|     ├───TextureCache //Cooked and cached
+|     ├───SoundCache //Cached
+|     └───scripts //Copied
+├───Radish
+├───Raw
+|     ├───DLC//Pack and metadata.
+|     └───Mod//Cooked and cached
 ```
