@@ -14,9 +14,9 @@ Number of items: Footer.dataentry_count
 Data_entry:
 {
    u8 hash
-   u1 compression
-   u4 size
-   u4 zsize : compressed size
+   u1 compression (only present in version > 2)
+   u4 size (only present in version > 2)
+   u4 zsize : compressed size in version > 2, entrysize in version < 3
    byte[zsize] compressed_data: zlib compressed bytes
 }
 ```
