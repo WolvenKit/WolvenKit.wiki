@@ -9,13 +9,13 @@
 Number of items: Footer.dataentry_count
 
 Data_entry:
-{
+[
   u8 hash
   u1 compression
   u4 size
   u4 zsize : compressed size
   byte[zsize] compressed_data: zlib compressed bytes
-}
+]
 
 ## <Data table>
 Number of items: Footer.tableentry_count
