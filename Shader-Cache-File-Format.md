@@ -2,9 +2,9 @@
 
 file structure:
 ```
-[Data entries]
-[Data table]
-[Footer]
+Data_entry[Footer.dataentry_count] shaders
+Table_entry[Footer.tableentry_count] materials?
+Footer
 ```
 
 ## <Data entries>
