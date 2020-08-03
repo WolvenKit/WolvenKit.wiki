@@ -76,8 +76,9 @@ stringlistentry:
    vlq_bit6_prefixed_string val
    u1 idx
 }
-
+```
 ## Footer
+
 ```
 Footer:
 {
