@@ -1,9 +1,11 @@
 # Shader.Cache
 
-<Data entries>
-<Data table>
-<Footer>
-
+file structure:
+```
+[Data entries]
+[Data table]
+[Footer]
+```
 
 ## <Data entries>
 Number of items: Footer.dataentry_count
