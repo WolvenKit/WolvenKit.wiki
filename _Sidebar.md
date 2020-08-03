@@ -11,5 +11,6 @@
   * [Export to fbx](https://github.com/Traderain/Wolven-kit/wiki/Export-to-fbx)
 * RedEngine Documentation
   * [Fileformats](https://github.com/Traderain/Wolven-kit/wiki/Fileformats)
+  * [Shader.Cache](https://github.com/Traderain/Wolven-kit/wiki/Shader-Cache-File-Format)
   * [Debug-protocol](https://github.com/Traderain/Wolven-kit/wiki/Debug-protocol)
   * [wcc_lite commands](https://github.com/Traderain/Wolven-kit/wiki/wcc_lite-command-reference)
