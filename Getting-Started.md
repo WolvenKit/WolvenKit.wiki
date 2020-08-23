@@ -25,7 +25,7 @@ There are some more setting found here:
 * Disable Welcome Form: disables the welcome form surprisingly.
 * Move uncooked files to Depot: When uncooking files from the game, the Witcher 3 Modding Tools will often uncook more files than the one specified. You can choose to save these overflow files in the depot for later use.
 
-![Wolvenkit Settings](https://github.com/rfuzzo/Wolven-kit/blob/master/assets/Settings.jpg)
+![Wolvenkit Settings](https://github.com/Traderain/Wolven-kit/wiki/assets/Settings.jpg)
 
 
 > The first launch of WolvenKit may take some time (up to around 15minutes) indexing the game's files. Subsequent launches are very fast (around 1 minute).
