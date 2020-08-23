@@ -7,7 +7,7 @@
 
 After the paths have been correctly specified, you are greeted with the Welcome Form. 
 
-![WolvenKit Welcome](https://github.com/rfuzzo/Wolven-kit/blob/master/assets/Welcome_annotated.jpg)
+![WolvenKit Welcome](https://github.com/Traderain/Wolven-kit/wiki/assets/Welcome_annotated.jpg)
 
 In order to use WolvenKit's functions and tools you need to have a **Mod Project**. Create a new Mod Project either from the link on the **welcome page**, from the **Menu** or from the **Toolbar**. 
 
