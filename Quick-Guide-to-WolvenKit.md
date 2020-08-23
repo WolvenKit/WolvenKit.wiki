@@ -9,7 +9,7 @@ The Asset Browser opens in a new window and let's you look through the game's as
 3. Collision Cache: Contains specific files with collision data in raw format (e.g. apb).
 4. Sound Cache: Contains the audio files of the game. 
 
-![Asset Browser](https://github.com/rfuzzo/Wolven-kit/blob/master/assets/AssetBrowser_annotated.jpg)
+![Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/assets/AssetBrowser_annotated.jpg)
 
 The asset browser works like a file system: You can navigate through the game's folders like in Windows Explorer. 
 * Double click on a file to add it to the list of files to add (displayed on the right-hand side)
