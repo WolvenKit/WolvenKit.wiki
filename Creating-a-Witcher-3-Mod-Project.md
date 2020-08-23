@@ -19,7 +19,7 @@ On the welcome form you find
 * your recent project files
 * useful links to this wiki and tutorials
 
-![WolvenKit New Project](https://github.com/rfuzzo/Wolven-kit/blob/master/assets/NewProject_annotated.jpg)
+![WolvenKit New Project](https://github.com/Traderain/Wolven-kit/wiki/assets/NewProject_annotated.jpg)
 
 After you created a new project, some control elements of WolvenKit are already visible: 
 * The **Mod Explorer** on the left
