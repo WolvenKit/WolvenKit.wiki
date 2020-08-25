@@ -6,7 +6,7 @@
   * [Project structure](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
   * [Package format](https://github.com/Traderain/Wolven-kit/wiki/Package-format)
 * WolvenKit Documentation
-  * [Comparison with wcc_lite](https://github.com/Traderain/Wolven-kit/wiki/WolvenKit-vs-wcc_lite---Current-status---Handling-Game-Files)
+  * [R/W Status](https://github.com/Traderain/Wolven-kit/wiki/WolvenKit-vs-wcc_lite---Current-status---Handling-Game-Files)
   * [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 * WolvenKit Tutorials
   * [Export to fbx](https://github.com/Traderain/Wolven-kit/wiki/Export-to-fbx)
