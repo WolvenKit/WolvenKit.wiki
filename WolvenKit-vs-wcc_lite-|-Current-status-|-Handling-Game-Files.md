@@ -4,7 +4,8 @@ There are several terms to designate both reading and writing :
 - Read : unpack, unbundle, extract, (wcc_lite)splitcache
 - Write : pack, bundle, compress, (wcc_lite)buildcache
 
-Following tables includes size numbers for vanilla game files, so as getting a hold of the proportions.
+Following table shows how row game files that you can find in your game directory are handled by both tools currently.
+It includes sizes and numbers for vanilla game files, so as getting a hold of the proportions.
 
 |                 |                |             |            |      |       |      |       | 
 |-----------------|----------------|-------------|------------|------|-------|------|-------| 
