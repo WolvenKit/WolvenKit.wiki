@@ -24,3 +24,6 @@ It includes sizes and numbers for vanilla game files, so as getting a hold of th
 | MetadataStore   | metadatastore  | 22          | 57 MB      | x    |       |      |       | 
 | Speech          | language       | 146         | 9449 MB    | x    |x      |      |       | 
 | Strings         | w3strings      | 500         | 246 MB     | x    |x      |      |       | 
+
+Related issues :
+- cache https://github.com/Traderain/Wolven-kit/issues/30
