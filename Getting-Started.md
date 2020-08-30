@@ -15,7 +15,8 @@ WolvenKit is the Witcher 3 Modding Community's mod editor. This means, it is a u
 WolvenKit will ask you for two things on first launch:
 1. The location of the Witcher 3 Game. WolvenKit will try to automatically fetch this information based on your steam/gog install. 
 2. The location of the Witcher 3 Modkit: If you don't already have the Modkit installed, you need to download it here: [https://www.nexusmods.com/witcher3/mods/3173](https://www.nexusmods.com/witcher3/mods/3173)
-3. 1. The location of the uncooked files depot. Wolvenkit will automatically set this path to the r4depot of wcc_lite, but you can chose any directory you want. 
+
+The location of the uncooked files depot. Wolvenkit will automatically set this path to the r4depot of wcc_lite.
 
 > Make sure you have no spaces in the path to the Modkit! WolvenKit will warn you in any case, but is best to install the Modkit in a location like e.g. D:\MODDING\Modkit.
 
