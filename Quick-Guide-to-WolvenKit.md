@@ -1,16 +1,30 @@
 # Quick Guide to WolvenKit Functions and Modding Actions
 
-## Adding game assets to your mod
+## Contents
+* [WolvenKit Tools](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit#wolvenKit-tutorials)
+* [WolvenKit Tutorials](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit#wolvenKit-tutorials)
+
+***
+
+## WolvenKit Tools
+
+### Adding game assets to your mod
 > Full Guide: [The Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 
+### Adding files from an existing mod
+> Full Guide: [The Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Mod-Browser)
 
-## Editing textures in WolvenKit
-> Full Guide: [Texture Editing](https://github.com/Traderain/Wolven-kit/wiki/G_Texture_Editing)
+### The Bulk Editor
+> Full Guide: [The Bulk Editor and Console](https://github.com/Traderain/Wolven-kit/wiki/Console)
+
+## WolvenKit Tutorials
+
+### Editing textures in WolvenKit
+> Full Guide: [Texture Editing](https://github.com/Traderain/Wolven-kit/wiki/Texture-Editing-in-WolvenKit)
+
+### Editing icons in WolvenKit
+> Full Guide: [Icon Editing](https://github.com/Traderain/Wolven-kit/wiki/Texture-Editing-in-WolvenKit#exceptions-icons-map-tiles-and-speedtree-textures)
 
 
-## Adding files from an existing mod
-
-
-
-## Editing scripts in WolvenKit
+### Editing scripts in WolvenKit
 

@@ -1,5 +1,11 @@
 # Texture Editing in WolvenKit
 
+## Contents
+* [The General Workflow](https://github.com/Traderain/Wolven-kit/wiki/Texture-Editing-in-WolvenKit#The-general-workflow)
+* [Exceptions: Icons, Map Tiles and Speedtree Textures](https://github.com/Traderain/Wolven-kit/wiki/Texture-Editing-in-WolvenKit#exceptions-icons-map-tiles-and-speedtree-textures)
+
+***
+
 ## The General Workflow
 Texture Editing in Wolvenkit is straightforward:
 
