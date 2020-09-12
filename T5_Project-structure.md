@@ -8,6 +8,7 @@
 * [Raw-Uncooked-Cooked](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#raw-uncooked-cooked)
 * [Creating a WolvenKit Mod](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#creating-a-wolvenkit-mod-from-the-ground-up)
 * [Creating a WolvenKit DLC](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#creating-a-wolvenkit-dlc-from-the-ground-up)
+* [Installing a WolvenKit Mod](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#packing-a-mod-in-wolvenkit)
 
 ***
 
@@ -33,25 +34,25 @@ The Witcher 3 modding workflow can sometimes be complicated, but here is a quick
 
 ## Creating a WolvenKit MOD from the ground-up
 0. Getting Started
-> [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
+> Full guide: [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
 1. Adding files to your Mod Project
-> [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
+> Full guide: [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 2. Edit the file in WolvenKit
-> [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Editing-Files)
+> Full guide: [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Editing-Files)
 3. Packing the Mod
-> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#packing-a-mod-in-wolvenkit) 
+> Full guide: [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#packing-a-mod-in-wolvenkit) 
 
 ## Creating a WolvenKit DLC from the ground-up
 0. Getting Started
-> [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
+> Full guide: [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
 1. Adding files to your DLC Project
-> [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
+> Full guide: [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 2. Edit the file in WolvenKit
-> [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Editing-Files)
+> Full guide: [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Editing-Files)
 3. Creating a .reddlc in WolvenKit
-> [Creating Reddlc](https://github.com/Traderain/Wolven-kit/wiki/Creating-reddlc)
+> Full guide: [Creating Reddlc](https://github.com/Traderain/Wolven-kit/wiki/Creating-reddlc)
 4. Packing the Mod
-> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#packing-a-mod-in-wolvenkit) 
+> Full guide: [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#packing-a-mod-in-wolvenkit) 
 
 
 ## Packing a Mod in WolvenKit
