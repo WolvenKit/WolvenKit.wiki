@@ -39,7 +39,7 @@ Bundle files are **[cooked files](https://github.com/Traderain/Wolven-kit/wiki/T
 Texture files are **[raw files](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)** and will be added to the **/Raw folder** in your mod or dlc project. 
 
 These raw files will first have to be **imported** into the witcher 3 xbm file format before you can install your mod. The imported files are then automatically placed into the **/Uncooked folder**
-> See here for an introduction to importing in WolvenKit with the [Import Utility](https://github.com/Traderain/Wolven-kit/wiki/Import-Utility)
+> For an introduction to importing in WolvenKit with the Import Utility see here: [Import Utility](https://github.com/Traderain/Wolven-kit/wiki/Import-Utility)
 
 > Exception! Icons (png), certain minimap tiles (jpg) and foliage textures (dds) are not raw files and do not have to be imported to xbm but will be added directly as .png/jpg/dds to the **[uncooked folder](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)**. WolvenKit handles these execptions automatically.
 
