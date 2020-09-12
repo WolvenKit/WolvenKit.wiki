@@ -2,7 +2,7 @@
 
 
 ***
-### [Next: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)
+### [Next: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
 ***
 
 
