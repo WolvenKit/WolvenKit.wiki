@@ -13,8 +13,6 @@ In order to use WolvenKit's functions and tools you need to have a **Mod Project
 
 > A WolvenKit mod project consists of a .w3modproj file and many folders, so it is advisable to create a new folder and save your WolvenKit project inside the new folder. Once you have created a new project, you can use WolvenKit to browse the game's assets or create your own.
 
-![WolvenKit New Project](https://github.com/Traderain/Wolven-kit/wiki/assets/NewProject_annotated.jpg)
-
 On the welcome form you find
 * buttons to create and open existing mod projects
 * a shortcut to opening the Preferences menu again
