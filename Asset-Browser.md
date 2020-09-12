@@ -17,7 +17,7 @@ The Asset Browser opens in a new window and lets you look through the game's ass
 4. Speech: Contains the speech files of the game. 
 5. Texture Cache: Contains all textures in raw format (e.g. tga). HINT: You can specify the extension to export in the settings.
 
-![Asset Browser Start Window](0.7_asset_browser0.jpg)
+![Asset Browser Start Window](https://github.com/Traderain/Wolven-kit/wiki/assets/0.7_asset_browser0.jpg)
 
 The asset browser works like a file system: You can navigate through the game's folders like in Windows Explorer. 
 * Double click on a file to add it to the list of files to add (displayed on the right-hand side)
