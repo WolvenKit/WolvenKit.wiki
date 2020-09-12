@@ -4,6 +4,12 @@
 ### [Previous: The Wolvenkit Main Window](https://github.com/Traderain/Wolven-kit/wiki/T3_Empty-main) --- [Next: The WolvenKit Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)
 ***
 
+## Contents
+* [Adding Bundle Files](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser#adding-game-assets-to-your-mod-bundled-files)
+* [Adding Textures](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser#adding-game-assets-to-your-mod-textures)
+
+***
+
 The Asset Browser is the main tool for adding files from the game (or another mod) to your mod project. 
 
 Open the Asset Browser either via the File Menu or by clicking on the inspect button on the Sidebar.
