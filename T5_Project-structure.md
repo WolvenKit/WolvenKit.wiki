@@ -7,7 +7,7 @@
 ## Raw-Uncooked-Cooked
 The Witcher 3 modding workflow can sometimes be complicated, but here is a quick rundown of the major concepts. 
 > The most important thing to understand is that the game's engine in most cases uses **custom file formats** that first have to be created ("imported into the engine") from more well-known file types. 
-1. **Raw files** are all files that first need to be imported into a Witcher 3 RedEngine file format. See here for more information: [Import Utility](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser) Files in this category include:
+1. **Raw files** are all files that first need to be imported into a Witcher 3 RedEngine file format. See here for more information: [Import Utility](https://github.com/Traderain/Wolven-kit/wiki/Import-Utility) Files in this category include:
     * Textures: .tga, .png, .dds etc
     * Meshes: .fbx
     * Apex cloth files: .apb
@@ -26,17 +26,17 @@ The Witcher 3 modding workflow can sometimes be complicated, but here is a quick
 
 ## Creating a WolvenKit MOD from the ground-up
 0. Getting Started
-> [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)
+> [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
 1. Adding files to your Mod Project
 > [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 2. Edit the file in WolvenKit
 > [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Editing-Files)
 3. Packing the Mod
-> [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Project-structure#) 
+> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure) 
 
 ## Creating a WolvenKit DLC from the ground-up
 0. Getting Started
-> [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)
+> [Creating a Witcher 3 Mod-Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
 1. Adding files to your DLC Project
 > [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 2. Edit the file in WolvenKit
@@ -44,7 +44,7 @@ The Witcher 3 modding workflow can sometimes be complicated, but here is a quick
 3. Creating a .reddlc in WolvenKit
 > [Creating Reddlc](https://github.com/Traderain/Wolven-kit/wiki/Creating-reddlc)
 4. Packing the Mod
-> [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Project-structure#) 
+> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure) 
 
 
 ## Packing a Mod in WolvenKit
