@@ -32,7 +32,7 @@ The Witcher 3 modding workflow can sometimes be complicated, but here is a quick
 2. Edit the file in WolvenKit
 > [Editing Files](https://github.com/Traderain/Wolven-kit/wiki/Editing-Files)
 3. Packing the Mod
-> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure) 
+> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#packing-a-mod-in-wolvenkit) 
 
 ## Creating a WolvenKit DLC from the ground-up
 0. Getting Started
@@ -44,7 +44,7 @@ The Witcher 3 modding workflow can sometimes be complicated, but here is a quick
 3. Creating a .reddlc in WolvenKit
 > [Creating Reddlc](https://github.com/Traderain/Wolven-kit/wiki/Creating-reddlc)
 4. Packing the Mod
-> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure) 
+> [The Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#packing-a-mod-in-wolvenkit) 
 
 
 ## Packing a Mod in WolvenKit
