@@ -17,17 +17,18 @@ Some control elements of WolvenKit are already visible:
 * The **Import Utility** on the right
 > Full Guide: [The Import Utility](https://github.com/Traderain/Wolven-kit/wiki/Import-Utility)
 
+## Folder Structure
 You can already see the structure of a Witcher 3 Mod Project to the left:
-> More information is found here: [Next: Adding game assets to your mod](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser) and here: [The Wicther 3 Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
+> More information is found here: [The Witcher 3 Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
 1. DLC: Files placed here will be made into a **dlc**, that is custom additional content which does not directly modify any vanilla game assets.
 2. MOD: Files placed here will be made into a **mod** mod, that is a custom modification of vanilla game assets. 
-3. RAW: This is a directory of all **raw** assets (pictures, meshes, apb files) See [here](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser#adding-game-assets-to-your-mod) for an explanation of what counts as a raw asset.
+3. RAW: This is a directory of all **raw** assets (pictures, meshes, apb files) See [here](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure) for an explanation of what counts as a raw asset.
 4. Radish: This directory is used for Wolvenkit-Radish Modding tools integration: See 
 > Full Guide: [Radish Integration in WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Radish-Utility)
 
-
-In the menus you will find important tools, settings and utilities for modding the witcher 3. Some examples: 
+In the menus you will find important tools, settings and utilities for modding the witcher 3. 
 > More information is found here: [Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
+Some examples: 
 1. File
 	* Adding game assets to your mod or dlc [Adding game assets to your mod](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 	* Adding assets from anothe mod to your mod or dlc [Adding mod assets to your mod](https://github.com/Traderain/Wolven-kit/wiki/Mod-Browser)
