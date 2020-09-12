@@ -30,4 +30,4 @@ There are some more setting found here:
 
 > The first launch of WolvenKit may take some time (up to around 15minutes) indexing the game's files. Subsequent launches are very fast (around 1 minute).
 
-## [Next: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)
+## [Next: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)
