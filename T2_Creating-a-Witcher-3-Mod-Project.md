@@ -2,7 +2,7 @@
 
 
 ***
-### [Previous: Getting Started](https://github.com/Traderain/Wolven-kit/wiki/Getting-Started) --- [Next: Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
+### [Previous: Getting Started](https://github.com/Traderain/Wolven-kit/wiki/T1_Getting-Started) --- [Next: The Main Window](https://github.com/Traderain/Wolven-kit/wiki/T3_Empty-main)
 ***
 
 After the paths have been correctly specified, you are greeted with the Welcome Form. 
@@ -23,4 +23,4 @@ On the welcome form you find
 
 ***
 
-## [Next: The Wolvenkit Main Window](https://github.com/Traderain/Wolven-kit/wiki/Empty-main)
+## [Next: The Wolvenkit Main Window](https://github.com/Traderain/Wolven-kit/wiki/T3_Empty-main)
