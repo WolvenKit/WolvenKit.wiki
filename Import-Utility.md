@@ -1,23 +1,8 @@
-# The Wolvenkit Main Window
+# The Import Utility
 
 
-***
-### [Previous: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)
-***
+**Use the Import Utility in WolvenKit** -  to convert the raw texture (.tga etc) to the Witcher 3 file format (.xbm). Click "Use Mod Files" and "Auto Fill Texture Groups" if applicable and then click "Import". WolvenKit will automatically import the raw texture to .xbm. The imported files are then automatically placed into the **/Uncooked folder** in your mod project.
 
-Once you created a new mod project, this is the main Wolvenkit Window from which everything is done. 
 
-![WolvenKit New Project](https://github.com/Traderain/Wolven-kit/wiki/assets/0.7_empty_proj.jpg)
+![Asset Browser Textures](https://github.com/Traderain/Wolven-kit/wiki/assets/0.7_import.jpg)
 
-Some control elements of WolvenKit are already visible: 
-* The **Mod Explorer** on the left
-> Full Guide: [The Mod Explorer](https://github.com/Traderain/Wolven-kit/wiki/Mod-Explorer)
-* The **Console** and the **Output** on the bottom
-> Full Guide: [The Console](https://github.com/Traderain/Wolven-kit/wiki/Console)
-> Full Guide: [The Output](https://github.com/Traderain/Wolven-kit/wiki/Output)
-* The **Import Utility** on the right
-> Full Guide: [The Import Utility](https://github.com/Traderain/Wolven-kit/wiki/Import-Utility)
-
-***
-
-## [Next: Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
