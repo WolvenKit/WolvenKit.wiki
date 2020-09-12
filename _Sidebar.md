@@ -20,5 +20,5 @@
   * [Shader.Cache](https://github.com/Traderain/Wolven-kit/wiki/Shader-Cache-File-Format)
   * [Debug-protocol](https://github.com/Traderain/Wolven-kit/wiki/Debug-protocol)
   * [wcc_lite commands](https://github.com/Traderain/Wolven-kit/wiki/wcc_lite-command-reference)
-  * [R/W Status](https://github.com/Traderain/Wolven-kit/wiki/WolvenKit-vs-wcc_lite-|-Current-status-|-Handling-Game-Files)
+  * [R/W Status](https://github.com/Traderain/Wolven-kit/wiki/WolvenKit-vs-wcc_lite-Current-status-Handling-Game-Files)
 * [Common problems](https://github.com/Traderain/Wolven-kit/wiki/Known-Issues-and-common-problems)
