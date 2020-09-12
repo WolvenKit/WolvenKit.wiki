@@ -26,22 +26,22 @@ The asset browser works like a file system: You can navigate through the game's 
 
 > Selecting "Uncook" or "Export" will attempt to uncook (this is usefull for meshes) or export (again, usefull for meshes) the selected file. Uncooked files will be placed into the **/Uncooked folder**. Exported files will be placed into the **/Raw folder** in your mod or dlc project. 
 
-> Different game files will be added to different folders in your mod project depending on the *kind* of files they are. See [here](https://github.com/Traderain/Wolven-kit/wiki/Project-structure) for an explanation of the general modding workflow in Witcher 3.
+> Different game files will be added to different folders in your mod project depending on the *kind* of files they are. See [here](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure) for an explanation of the general modding workflow in Witcher 3.
 
 ## Adding Game Assets to your mod: Bundled Files
 
-Bundle files are **[cooked files](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)** and will be added to the **/Cooked folder** in your mod or dlc project.
+Bundle files are **[cooked files](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)** and will be added to the **/Cooked folder** in your mod or dlc project.
 
 ![Asset Browser Bundle](https://github.com/Traderain/Wolven-kit/wiki/assets/0.7_asset_browser_bundle.jpg)
 
 
 ## Adding Game Assets to your mod: Textures
-Texture files are **[raw files](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)** and will be added to the **/Raw folder** in your mod or dlc project. 
+Texture files are **[raw files](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)** and will be added to the **/Raw folder** in your mod or dlc project. 
 
 These raw files will first have to be **imported** into the witcher 3 xbm file format before you can install your mod. The imported files are then automatically placed into the **/Uncooked folder**
 > See here for an introduction to importing in WolvenKit with the [Import Utility](https://github.com/Traderain/Wolven-kit/wiki/Import-Utility)
 
-> Exception! Icons (png), certain minimap tiles (jpg) and foliage textures (dds) are not raw files and do not have to be imported to xbm but will be added directly as .png/jpg/dds to the **[uncooked folder](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)**. WolvenKit handles these execptions automatically.
+> Exception! Icons (png), certain minimap tiles (jpg) and foliage textures (dds) are not raw files and do not have to be imported to xbm but will be added directly as .png/jpg/dds to the **[uncooked folder](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)**. WolvenKit handles these execptions automatically.
 
 
 ![Asset Browser Textures](https://github.com/Traderain/Wolven-kit/wiki/assets/0.7_asset_browser_textures.jpg)
