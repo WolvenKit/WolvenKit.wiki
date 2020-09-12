@@ -19,7 +19,7 @@ Some control elements of WolvenKit are already visible:
 
 ## Folder Structure
 You can already see the structure of a Witcher 3 Mod Project to the left:
-> More information is found here: [The Witcher 3 Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
+> More information is found here: [The Witcher 3 Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)
 1. DLC: Files placed here will be made into a **dlc**, that is custom additional content which does not directly modify any vanilla game assets.
 2. MOD: Files placed here will be made into a **mod** mod, that is a custom modification of vanilla game assets. 
 3. RAW: This is a directory of all **raw** assets (pictures, meshes, apb files) See [here](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure) for an explanation of what counts as a raw asset.
