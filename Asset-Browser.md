@@ -5,6 +5,7 @@
 ***
 
 ## Contents
+* [The Main View](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser#the-main-view)
 * [Adding Bundle Files](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser#adding-game-assets-to-your-mod-bundled-files)
 * [Adding Textures](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser#adding-game-assets-to-your-mod-textures)
 
@@ -16,6 +17,7 @@ Open the Asset Browser either via the File Menu or by clicking on the inspect bu
 
 ![Open Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/assets/Inked0.7_asset_browser_open_LI.jpg)
 
+## The Main View
 The Asset Browser opens in a new window and lets you look through the game's assets (Files, Textures, Models, etc). There are five different categories of assets:
 1. Bundled Files: These are all files that are compressed inside a _Bundle_ (e.g. blob0.bundle) in the game's data.
 2. Collision Cache: Contains specific files with collision data in raw format (e.g. apb).
