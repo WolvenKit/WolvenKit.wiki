@@ -26,6 +26,7 @@ You can already see the structure of a Witcher 3 Mod Project to the left:
 4. Radish: This directory is used for Wolvenkit-Radish Modding tools integration: See 
 > Full Guide: [Radish Integration in WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Radish-Utility)
 
+## Menus
 In the menus you will find important tools, settings and utilities for modding the witcher 3. 
 > More information is found here: [Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
 Some examples: 
