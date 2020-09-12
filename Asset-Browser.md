@@ -1,7 +1,7 @@
 # Adding Game Assets to your mod: The Asset Browser
 
 ***
-### [Previous: The Wolvenkit Main Window](https://github.com/Traderain/Wolven-kit/wiki/Empty-main) --- [Next: The WolvenKit Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
+### [Previous: The Wolvenkit Main Window](https://github.com/Traderain/Wolven-kit/wiki/T3_Empty-main) --- [Next: The WolvenKit Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)
 ***
 
 The Asset Browser is the main tool for adding files from the game (or another mod) to your mod project. 
@@ -49,4 +49,4 @@ These raw files will first have to be **imported** into the witcher 3 xbm file f
 
 ***
 
-## [Next: The WolvenKit Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
+## [Next: The WolvenKit Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)
