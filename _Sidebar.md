@@ -14,7 +14,7 @@
   * [Package format](https://github.com/Traderain/Wolven-kit/wiki/Package-format)
 * WolvenKit Tutorials
   * [Export to fbx](https://github.com/Traderain/Wolven-kit/wiki/Export-to-fbx)
-  * [Texture Editing](https://github.com/Traderain/Wolven-kit/wiki/G_Texture_Editing)
+  * [Texture Editing](https://github.com/Traderain/Wolven-kit/wiki/Texture-Editing-in-WolvenKit)
 * RedEngine Documentation
   * [Fileformats](https://github.com/Traderain/Wolven-kit/wiki/Fileformats)
   * [Shader.Cache](https://github.com/Traderain/Wolven-kit/wiki/Shader-Cache-File-Format)
