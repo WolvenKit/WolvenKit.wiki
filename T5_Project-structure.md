@@ -4,6 +4,13 @@
 ### [Previous: Adding game assets to your mod](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 ***
 
+## Contents
+* [Raw-Uncooked-Cooked](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#raw-uncooked-cooked)
+* [Creating a WolvenKit Mod](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#creating-a-wolvenkit-mod-from-the-ground-up)
+* [Creating a WolvenKit DLC](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure#creating-a-wolvenkit-dlc-from-the-ground-up)
+
+***
+
 ## Raw-Uncooked-Cooked
 The Witcher 3 modding workflow can sometimes be complicated, but here is a quick rundown of the major concepts. 
 > The most important thing to understand is that the game's engine in most cases uses **custom file formats** that first have to be created ("imported into the engine") from more well-known file types. 
