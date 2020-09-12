@@ -2,7 +2,7 @@
 
 
 ***
-### [Previous: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)--- [Next: Adding game assets to your mod](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
+### [Previous: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/T2_Creating-a-Witcher-3-Mod-Project)--- [Next: Adding game assets to your mod](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 ***
 
 Once you created a new mod project, this is the main Wolvenkit Window from which everything is done. 
