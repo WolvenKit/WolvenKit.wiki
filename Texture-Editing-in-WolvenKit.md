@@ -3,7 +3,7 @@
 ## The General Workflow
 Texture Editing in Wolvenkit is straightforward:
 
-1. **Browse the Asset Browser** - TextureCache for the desired texture. Click "add to mod/dlc". Texture files are **[raw files](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)** and will be added to the **/Raw folder** in your mod or dlc project. Depending on your [settings](https://github.com/Traderain/Wolven-kit/wiki/Getting-Started), the texture will be exported as .tga, .png, .jpg or .dds.
+1. **Browse the Asset Browser** - TextureCache for the desired texture. Click "add to mod/dlc". Texture files are **[raw files](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)** and will be added to the **/Raw folder** in your mod or dlc project. Depending on your [settings](https://github.com/Traderain/Wolven-kit/wiki/T1_Getting-Started), the texture will be exported as .tga, .png, .jpg or .dds.
 > Full Guide: [The Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser#Adding-Game-Assets-to-your-mod-Textures)
 
 ![Asset Browser Textures](https://github.com/Traderain/Wolven-kit/wiki/assets/0.7_asset_browser_textures.jpg)
@@ -16,7 +16,7 @@ Texture Editing in Wolvenkit is straightforward:
 ![Asset Browser Textures](https://github.com/Traderain/Wolven-kit/wiki/assets/0.7_import.jpg)
 
 4. Click "Pack Mod".
-> See [The WolvenKit Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
+> See [The WolvenKit Modding Workflow](https://github.com/Traderain/Wolven-kit/wiki/T5_Project-structure)
 
 ## Exceptions: Icons, Map Tiles and Speedtree Textures
 > Icons (png), Map tiles (jpg) and certain foliage textures (dds) do not need to be imported to xbm before packing a mod. WolvenKit will instead place these files directly into the **/Uncooked folder** of your mod project. From there, edit and pack the mod directly **(skip step 3!)**.
