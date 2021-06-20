@@ -1,9 +1,13 @@
 # Welcome to the Wolven-kit wiki!
 
-Here you will find the basics you need to know about Wolven kit.
-
 ***
 
-## [Getting Started](https://github.com/Traderain/Wolven-kit/wiki/T1_Getting-Started)
+https://wiki.cybermods.net/wolvenkit
 
-## [Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
+## RED3 - The Witcher 3
+[Wolvenkit 7: https://wiki.cybermods.net/wolvenkit-7/](https://wiki.cybermods.net/wolvenkit-7/)
+[REDengine 3 research: https://wiki.cybermods.net/redengine3-research/](https://wiki.cybermods.net/redengine3-research/)
+
+## RED4 - Cyberpunk 2077
+[Wolvenkit 8 + cp77tools:  https://wiki.cybermods.net/wolvenkit](https://wiki.cybermods.net/wolvenkit)
+[REDengine 4 research: https://wiki.cybermods.net/redengine4-research/](https://wiki.cybermods.net/redengine4-research/)
