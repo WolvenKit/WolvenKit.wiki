@@ -3,7 +3,7 @@
 ***
 
 ## RED3 - The Witcher 3
-* [Legacy WolvenKit: https://wiki.cybermods.net/wolvenkit-7/](https://wiki.cybermods.net/legacy-wolvenkit/)
+* [Legacy WolvenKit: https://wiki.cybermods.net/legacy-wolvenkit/](https://wiki.cybermods.net/legacy-wolvenkit/)
 * [REDengine 3 research: https://wiki.cybermods.net/redengine3-research/](https://wiki.cybermods.net/redengine3-research/)
 
 ## RED4 - Cyberpunk 2077
