@@ -22,7 +22,7 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |journal editor| ✅ | N.A. |
 |quest editor| ✅ | ❌ (in progress) |
 ||||
-|Edit w2rc files| ✅ | ❌ (better UI in progress) |
+|Edit w2rc files| ✅ | ❌ (better UI in progress) [#457](https://github.com/WolvenKit/WolvenKit/issues/457)|
 |Create new w2rc files| ✅ | ✅ |
 ||||
 |Connect to the game| ✅ | ❌ |
