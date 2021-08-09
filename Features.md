@@ -22,3 +22,5 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Create new w2rc files| ✅ | ✅ |
 ||||
 |Connect to the game| ✅ | ❌ |
+||||
+|Level renderer| ✅ | ❌ |
