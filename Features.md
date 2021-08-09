@@ -10,13 +10,13 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Pack| ✅ (wcc + native) | ✅ (native) |
 ||||
 |Texture export| ✅ (wcc + native) | ✅ (native) |
-|Texture import| ✅ (wcc + native) | ❌ |
+|Texture import| ✅ (wcc + native) | ❌ (does not create new file) |
 |Mesh export| ✅ (wcc) | ✅ (native) |
-|Mesh import| ✅ (wcc) | ❌ |
+|Mesh import| ✅ (wcc) | ❌ (does not create new file) |
 |CollisionCache export| ✅ | N.A. |
 |CollisionCache import| ✅ (wcc) | N.A. |
-|Animation export| ✅ | ❌ |
-|Animation import| ✅ | ❌ |
+|Animation export| ✅ | ❌ (in progress) |
+|Animation import| ✅ | ❌ (in progress) |
 ||||
 |Edit w2rc files| ✅ | ✅ |
 |Create new w2rc files| ✅ | ✅ |
