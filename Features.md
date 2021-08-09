@@ -14,7 +14,7 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Mesh export| ✅ (wcc) | ✅ (native) |
 |Mesh import| ✅ (wcc) | ❌ |
 |CollisionCache export| ✅ | N.A. |
-|CollisionCache import| ❓ | N.A. |
+|CollisionCache import| ✅ (wcc) | N.A. |
 |Animation export| ✅ | ❌ |
 |Animation import| ✅ | ❌ |
 ||||
