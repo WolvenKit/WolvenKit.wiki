@@ -18,6 +18,8 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Animation export| ✅ | ❌ (in progress) |
 |Animation import| ✅ | ❌ (in progress) |
 ||||
+|Edit string/location files| ✅ | ✅ N.A. |
+||||
 |Edit w2rc files| ✅ | ✅ |
 |Create new w2rc files| ✅ | ✅ |
 ||||
