@@ -9,10 +9,17 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Uncook| ✅ (wcc) | ❌ |
 |Pack| ✅ (wcc + native) | ✅ (native) |
 ||||
-|Texture Export| ✅ (wcc + native) | ✅ (native) |
-|Texture Import| ✅ (wcc + native) | ❌ |
-|Mesh Export| ✅ (wcc) | ✅ (native) |
-|Mesh Import| ✅ (wcc) | ❌ |
+|Texture export| ✅ (wcc + native) | ✅ (native) |
+|Texture import| ✅ (wcc + native) | ❌ |
+|Mesh export| ✅ (wcc) | ✅ (native) |
+|Mesh import| ✅ (wcc) | ❌ |
+|CollisionCache export| ✅ | N.A. |
+|CollisionCache import| ❓ | N.A. |
+|Animation export| ✅ | ❌ |
+|Animation import| ✅ | ❌ |
+
 ||||
 |Edit w2rc files| ✅ | ✅ |
 |Create new w2rc files| ✅ | ✅ |
+||||
+|Connect to the game| ✅ | ❌ |
