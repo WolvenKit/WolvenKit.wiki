@@ -17,7 +17,6 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |CollisionCache import| ❓ | N.A. |
 |Animation export| ✅ | ❌ |
 |Animation import| ✅ | ❌ |
-
 ||||
 |Edit w2rc files| ✅ | ✅ |
 |Create new w2rc files| ✅ | ✅ |
