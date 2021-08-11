@@ -17,6 +17,8 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |CollisionCache import| ✅ (wcc) | N.A. |
 |Animation export| ✅ | ❌ (in progress) |
 |Animation import| ✅ | ❌ (in progress) |
+|Audio export| ❓ | ❓ |
+|Ausio import| ❓ | ❓ |
 ||||
 |string/location editor| ✅ | ✅ N.A. |
 |journal editor| ✅ | N.A. |
