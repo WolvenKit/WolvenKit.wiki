@@ -16,10 +16,18 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Mesh import| ✅ (wcc) | ❌ (does not create new file) |
 |CollisionCache export| ✅ | N.A. |
 |CollisionCache import| ✅ (wcc) | N.A. |
-|Animation export| ✅ (with an obscure fork) | ❌ (in progress) |
-|Animation import| ✅ (with an obscure fork) | ❌ (in progress) |
-|Audio export| ❓ | ❓ |
-|Audio import| ❓ | ❓ |
+|Animations|||
+|Face export| ✅ (with an obscure fork) | ❌ (in progress) |
+|Face import| ✅ (with an obscure fork) | ❌ (in progress) |
+|Character export| ✅ (with an obscure fork) | ❌ (in progress) |
+|Character import| ✅ (with an obscure fork) | ❌ (in progress) |
+|Audio|||
+|Opus export| N.A. | ✅  |
+|Opus import| N.A. | ✅  |
+|Wem export| ❓ | ✅  |
+|Wem import| ❓ | ✅ (wwise) |
+|Bnk export| ❓ | ❌ |
+|Bnk import| ❓ | ❌ |
 
 ## Editing
 | Feature  |Wolvenkit 7 (Red3)|Wolvenkit 8 (Red 4)|
