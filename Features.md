@@ -9,6 +9,7 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Unbundle| ✅ (native) | ✅ (native) |
 |Uncook| ✅ (wcc) | ❌ |
 |Pack| ✅ (wcc + native) | ✅ (native) |
+|Buffer editing| ✅ (flat compiled data) | ❌ |
 ||||
 |Texture export| ✅ (wcc + native) | ✅ (native) |
 |Texture import| ✅ (wcc + native) | ❌ (does not create new file) |
