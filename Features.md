@@ -3,6 +3,7 @@
 where _native_ means implemented in Wolvenkit not using official modding tools.
 No parenthetical comment means natively implemented in Wolvenkit.
 
+## File I/O
 | Feature  |Wolvenkit 7 (Red3)|Wolvenkit 8 (Red 4)|
 |:----|:----:|:----:|
 |Unbundle| ✅ (native) | ✅ (native) |
@@ -19,7 +20,10 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Animation import| ✅ (with an obscure fork) | ❌ (in progress) |
 |Audio export| ❓ | ❓ |
 |Audio import| ❓ | ❓ |
-||||
+
+## Editing
+| Feature  |Wolvenkit 7 (Red3)|Wolvenkit 8 (Red 4)|
+|:----|:----:|:----:|
 |string/location editor| ✅ | ✅ N.A. |
 |journal editor| ✅ | N.A. |
 |quest editor| ✅ | ❌ (in progress) |
@@ -27,6 +31,9 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Edit w2rc files| ✅ | ❌ (better UI in progress) [#457](https://github.com/WolvenKit/WolvenKit/issues/457)|
 |Create new w2rc files| ✅ | ✅ |
 ||||
-|Connect to the game| ✅ | ❌ |
-||||
 |Level renderer| ✅ | ❌ |
+
+## Misc
+| Feature  |Wolvenkit 7 (Red3)|Wolvenkit 8 (Red 4)|
+|:----|:----:|:----:|
+|Connect to the game| ✅ | ❌ |
