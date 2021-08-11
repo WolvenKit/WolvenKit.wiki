@@ -18,7 +18,7 @@ No parenthetical comment means natively implemented in Wolvenkit.
 |Animation export| ✅ | ❌ (in progress) |
 |Animation import| ✅ | ❌ (in progress) |
 |Audio export| ❓ | ❓ |
-|Ausio import| ❓ | ❓ |
+|Audio import| ❓ | ❓ |
 ||||
 |string/location editor| ✅ | ✅ N.A. |
 |journal editor| ✅ | N.A. |
