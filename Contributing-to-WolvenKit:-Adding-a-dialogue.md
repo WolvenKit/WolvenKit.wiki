@@ -26,22 +26,22 @@ public partial class YourNewDialogView : IViewFor<YourDialogueAppViewModel>
 You can add more stuff in the `Window` definition for convenience/functionality. Here are a few examples: 
 
 ### Data context
+This will give you auto completion and type checks for `WolvenKit.Views.Dialogs.YourNewDialog`
 ```xaml
     DataContext="{Binding RelativeSource={RelativeSource Self}, Path=ViewModel}"
 ```
-This will give you auto completion and type checks for `WolvenKit.Views.Dialogs.YourNewDialog`
 
 ### Auto-focus a field
+This will set keyboard focus to the textbox specified in the `ElementName`
 ```xaml
     FocusManager.FocusedElement="{Binding ElementName=MyCoolNewTextbox}"
 ```
-This will set keyboard focus to the textbox specified in the `ElementName`
 
 ### Always on top
+This will make sure that the dialogue is always on top, even if you tab out of WKit
 ```xaml
     Topmost="True"
 ```
-This will make sure that the dialogue is always on top, even if you tab out of WKit
 
 ### Position: center of screen
 ```xaml
