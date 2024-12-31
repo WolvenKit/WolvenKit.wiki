@@ -2,6 +2,7 @@
 
 If you are not a developer and want to find Wolvenkit usage instructions, please check [wiki.redmodding.org/wolvenkit](https://wiki.redmodding.org/wolvenkit)!
 
+To start contributing to Wolvenkit, please check the page list in the sidebar.
 
 ***
 
