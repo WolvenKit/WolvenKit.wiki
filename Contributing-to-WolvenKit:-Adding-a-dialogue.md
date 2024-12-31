@@ -2,19 +2,17 @@
 
 ⚠️ If you just want want to use a simple dialogue, check [Interactions.cs](https://github.com/WolvenKit/WolvenKit/blob/main/WolvenKit.App/Interaction/Interactions.cs). No need to reimplement the wheel!
 
-## Step 1: the model
+## Model
 1. Create a dialogue model (YourDialogueAppViewModel) under `WolvenKit.App/ViewModels/Dialogs`. This class will hold the **logic** for your dialogue, as well as the **values** that you want to have available after the dialogue closed.
 
-## Step 2: the view
-
-❓🤔TODO: Is this the dialogue model we want to use? (Check with Rayshader)
+## View
 
 1. Create a .xaml file for your dialogue under `WolvenKit/Views/Dialogs`. This class will hold the UI (`.xaml`) and the UI specific logic (`.xaml.cs`)
-2. In the .xaml.cs, hook up the model from Step 1:
+2. In the .xaml.cs, hook up the model:
 ```cs
 public partial class YourNewDialogView : IViewFor<YourDialogueAppViewModel>
 ```
-3. In the .xaml, hook up the model from Step 1:
+3. In the .xaml, hook up the model:
 ```xaml
 <Window
     x:Class="WolvenKit.Views.Dialogs.YourNewDialogView"
@@ -53,17 +51,27 @@ This will make sure that the dialogue is always on top, even if you tab out of W
     SizeToContent="WidthAndHeight"
 ```
 
-# Step 3 (optional): Register the view
+You should provide a minimum width and height using:
+```xaml
+   MinWidth="640"
+   MinHeight="480"
+```
+Change values based on the requirements of your view. You should use responsive values to
+scale the dialog based on user's screen resolution (option Scale UI in Settings). It can be
+done using known values from [App.Sizes.xaml](https://github.com/WolvenKit/WolvenKit/blob/main/WolvenKit/Themes/App.Sizes.xaml#L182).
+You can either use them, or if needed, add new ones for your specific dialog, see [these guidelines](https://github.com/WolvenKit/WolvenKit/blob/main/docs/CONTRIBUTING.md#xaml).
+
+# Register the view (optional)
 If you want your dialogue view to be available in the main menu, you need to make it available via [Interactions.cs](https://github.com/WolvenKit/WolvenKit/blob/main/WolvenKit.App/Interaction/Interactions.cs) -> [MainView.xaml.cs.cs](https://github.com/WolvenKit/WolvenKit/blob/main/WolvenKit/Views/Shell/MainView.xaml.cs).
 
-## 3.1: Set up the hook
+## Set up the hook
 In [Interactions.cs](https://github.com/WolvenKit/WolvenKit/blob/main/WolvenKit.App/Interaction/Interactions.cs), add a new method with a tuple for your arguments:
 ```cs
     public static Func<(string, string), YourDialogueAppViewModel?> ShowMyNewDialogue { get; set; } = _ => throw new NotImplementedException();
 ```
 
-## 3.2 Register the dialogue
-In [MainView.xaml.cs.cs](https://github.com/WolvenKit/WolvenKit/blob/main/WolvenKit/Views/Shell/MainView.xaml.cs), implement the actual dialogue logic: 
+## Register the dialogue
+In [MainView.xaml.cs](https://github.com/WolvenKit/WolvenKit/blob/main/WolvenKit/Views/Shell/MainView.xaml.cs), implement the actual dialogue logic: 
 ```cs
   Interactions.ShowMyNewDialogue = (string arg1, string arg2) =>
     {
@@ -76,4 +84,4 @@ In [MainView.xaml.cs.cs](https://github.com/WolvenKit/WolvenKit/blob/main/Wolven
     };
 ```
 
-That's it, time to implement the logic
+That's it, time to implement the logic.
